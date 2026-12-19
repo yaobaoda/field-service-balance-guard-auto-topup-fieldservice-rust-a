@@ -1,0 +1,12 @@
+[package]
+name = "field-service-balance-guard"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "field_service_balance_guard"
+path = "src/lib.rs"
+
+[[bin]]
+name = "field-service"
+path = "src/main.rs"
